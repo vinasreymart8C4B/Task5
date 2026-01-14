@@ -1,0 +1,53 @@
+ will save each student’s marks along with student’s name.
+• Application will calculate total marks.
+• Application will show position and report card in descending order.
+
+Output should be like: Press any following key
+Enter Total Students : 2
+Enter Student Name : Lucy
+Enter English Marks (Out Of 100) : 50
+Enter Math Marks (Out Of 100) : 60
+Enter Computer Marks (Out Of 100) : 30
+*********************************************
+Enter Student Name : Bartolo
+Enter English Marks (Out Of 100) : 60
+Enter Math Marks (Out Of 100) : 70
+Enter Computer Marks (Out Of 100) : 30
+****************Report Card*******************
+****************************************
+Student Name: Bartolo, Position: 1, Total:
+160/300
+****************************************
+Student Name: Lucy, Position: 2, Total:
+140/300
+****************************************
+
+
+
+• Use multi-dimension array to store student’s information.
+• Use loops to iterate over each student’s information to generate report.
+
+Performance Criteria Checklist:
+
+
+
+• The application must successfully use a multi-dimensional array (or an equivalent structure like an array of objects/structs) to store all student data.
+• Student Data Saved: For each student, the application must correctly save and associate:
+
+
+The Student's Name (string).
+
+English Marks (integer).
+
+Math Marks (integer).
+
+Computer Marks (integer).
+
+
+
+• Input Iteration: The application must use a loop structure to prompt for and accept marks for the specified total number of students.
+• Input Robustness: The code should handle potential errors (e.g., marks entered outside the 0-100 range or non-numeric input) without crashing (highly recommended).
+• Total Marks Calculation: The application must accurately calculate the sum of English, Math, and Computer marks for every student.
+• Sorting Logic: The application must implement a logic to sort the students based on their Total Marks in descending order (highest total first).
+• Position Assignment: The application must correctly assign the position (rank) to each student based on the sorted total marks (e.g., the student with the highest total is Position 1).
+• Output and Formatting
